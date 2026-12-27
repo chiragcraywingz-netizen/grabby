@@ -1,0 +1,10 @@
+.gradle/
+.kotlin/
+build/
+release/
+local.properties
+keystore.properties
+*.jks
+icon-options/
+t_share.sh
+tools_device.sh

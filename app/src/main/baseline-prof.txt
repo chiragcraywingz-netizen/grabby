@@ -1,0 +1,11 @@
+HSPLcom/grabby/app/**->**(**)**
+Lcom/grabby/app/**;
+HSPLandroidx/compose/**->**(**)**
+Landroidx/compose/**;
+HSPLandroidx/activity/**->**(**)**
+HSPLandroidx/lifecycle/**->**(**)**
+HSPLandroidx/collection/**->**(**)**
+HSPLkotlinx/coroutines/**->**(**)**
+HSPLkotlin/**->**(**)**
+HSPLcoil3/**->**(**)**
+Lcoil3/**;
