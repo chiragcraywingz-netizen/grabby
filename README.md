@@ -2,7 +2,24 @@
 
 **See it. *Grab it.***
 
-An Android app that saves videos, photos and audio from a link. Share a post to Grabby and it goes straight to your gallery.
+Still screen-recording reels? Share the post to Grabby and it lands in your gallery.
+
+- Up to 4K, when the post has it
+- Just want the song? Save it as MP3
+- Whole carousels and playlists in one go
+- No ads, no sign-up, no tracking
+- The code is public, so you can check it yourself
+
+**[Download Grabby](../../releases/latest)**. Free, for Android 10 and newer.
+
+<p>
+  <img src="docs/slide-1.png" width="49%" alt="A claw holding a link. Stop screen-recording reels. Grab them.">
+  <img src="docs/slide-2.png" width="49%" alt="Share it to Grabby. Keep scrolling. The Android share menu with Grabby in it, and the message Saving to your gallery.">
+  <img src="docs/slide-3.png" width="49%" alt="Take it in 4K. Or just the song. Up to 4K, MP3 or M4A, subtitles, whole carousels, playlists, many links at once, pause and resume, Wi-Fi only.">
+  <img src="docs/slide-4.png" width="49%" alt="Don’t trust us. Check us. Android’s permission page for Grabby lists only notifications. Open code, no ads or trackers, no sign-up, updates itself.">
+</p>
+
+<sub>On screen: Big Buck Bunny, Blender Foundation, CC BY 3.0</sub>
 
 ## Install
 
