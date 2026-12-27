@@ -26,7 +26,7 @@ You need JDK 21, the Android SDK (platform 37.1) and Gradle 9.9.
 
 - Set the tool folders in `env.sh`.
 - Set the path to your signing key file in `app/build.gradle.kts`.
-- Run `bash release.sh`. The APKs land in `release/`.
+- Run `bash release.sh`. The APKs land in `release/`. `publish.sh` builds and publishes a new version.
 
 `pack_engines.py` packs the yt-dlp and gallery-dl versions installed on your computer into the app.
 

@@ -1,0 +1,21 @@
+# publish.sh sends this file and the finished APKs on a short-lived branch.
+# It turns them into a release, then removes the branch.
+name: Release
+on:
+  push:
+    branches: [release-upload]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          git clone -q --depth 1 -b release-upload "https://x-access-token:$GH_TOKEN@github.com/$GH_REPO" up
+          cd up
+          v=$(cat VERSION)
+          gh release create "v$v" *.apk --target main --title "Grabby $v" --notes-file NOTES.md --latest
+          gh api -X DELETE "repos/$GH_REPO/git/refs/heads/release-upload"
